@@ -1,0 +1,19 @@
+OCCUPATIONAL STRESS - DESCRIPTIVE STATISTICS
+Sample size: 30
+
+              count   mean    std   min    25%   50%   75%    max
+Stress Score   30.0  34.30  10.54  17.0  26.25  31.5  43.0   60.0
+Workload       30.0  58.00  21.62  24.0  48.00  54.0  76.0  100.0
+Fatigue        30.0  23.50  10.18   0.0  20.00  25.0  30.0   40.0
+Distraction    30.0  23.67  20.38   0.0  10.00  20.0  37.5   60.0
+
+STRESS CLASSIFICATION
+Resultado
+2.0    16
+3.0     9
+1.0     3
+4.0     2
+Name: count, dtype: int64
+
+Classification labels:
+{1.0: 'No stress', 2.0: 'Light stress', 3.0: 'Regular stress', 4.0: 'Severe stress'}

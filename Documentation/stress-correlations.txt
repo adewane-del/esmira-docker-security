@@ -1,0 +1,21 @@
+NORMALITY TESTS - SHAPIRO-WILK
+Stress Score    W = 0.953, p = 0.2075
+Workload        W = 0.933, p = 0.0586
+Fatigue         W = 0.950, p = 0.1689
+Distraction     W = 0.885, p = 0.0037
+
+CORRELATION ANALYSIS
+Outcome variable: Psychological Stress
+Sample size: 30
+
+Workload and Stress
+Pearson:  r = -0.177, p = 0.3493
+Spearman: rho = -0.191, p = 0.3125
+
+Fatigue and Stress
+Pearson:  r = 0.096, p = 0.6141
+Spearman: rho = 0.049, p = 0.7970
+
+Distraction and Stress
+Pearson:  r = 0.267, p = 0.1540
+Spearman: rho = 0.367, p = 0.0458
