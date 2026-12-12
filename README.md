@@ -93,3 +93,6 @@ This environment is **not production-ready** for confidential clinical or psycho
 - Palacio, R., Borrego, G., & Castro, L. A. (2022). *Software developers and stress data* (Version 1). Mendeley Data. [DOI](https://doi.org/10.17632/mfrcwxg75h.1)
 
 No credentials, raw participant data, server configuration secrets, or upstream application source are included in this portfolio documentation.
+## Project Documentation
+
+[Read the full technical project report](Documentation/PROJECT_WRITEUP_GITHUB.md) for detailed deployment procedures, security testing, statistical analysis, and supporting screenshots.
